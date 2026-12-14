@@ -5,7 +5,7 @@ description: Rewrite AI-like or overly formal writing to feel natural, clear, an
 
 # Humanizer
 
-Use this skill when the user asks to humanize, naturalize, de-AI, or improve writing, or when a draft feels mechanically repetitive, inflated, or overly polished.
+Use this skill when the user asks to humanize, naturalize, de-AI, or improve writing, or when a draft feels mechanically repetitive, inflated, or overly polished or when the user asks for an essay or other writing from scratch.
 
 ## Goal
 
@@ -47,3 +47,29 @@ Before returning the rewrite:
 - Improve rhythm while keeping technical precision.
 - Adapt the same ideas to a warmer, more concise, or more formal voice.
 - Suggest alternatives only when the user asks for options.
+## Drafting from scratch
+
+When asked to write an essay (not just edit one), apply these rules while writing so it needs no cleanup:
+
+- Ask for, or use, the user's brief, word count, sources, notes, and a sample of their own writing. Match that voice, including its level of formality.
+- Take a clear position early and argue it. Avoid surveying "both sides" without a conclusion.
+- Open with the actual point, not a broad statement about society, history, or technology.
+- Use specific examples, figures, and named sources instead of generalities. Never invent citations or facts. Mark gaps with [add source].
+- Vary sentence length. Mix short blunt sentences with longer ones. Vary paragraph length too.
+- Don't make every paragraph the same shape (claim, three supports, neat wrap-up line).
+- End by saying something, not by restating the intro.
+
+## Common tells to avoid
+
+- Openers like "In today's fast-paced world", "Throughout history", "It is important to note"
+- Words like delve, tapestry, landscape, multifaceted, pivotal, underscore, testament, navigate (figuratively)
+- Stacked transitions: moreover, furthermore, in conclusion, overall
+- Lists of three everywhere, and "not only... but also" constructions
+- Heavy em dashes and tidy one-line paragraph summaries
+- Hedging every claim, or praising the topic ("a fascinating issue")
+
+## Example
+
+Stiff: "Renewable energy plays a pivotal role in addressing climate change, offering a multifaceted solution to a complex global challenge."
+
+Natural: "Wind and solar now cost less than new coal in most countries. That price shift, more than any pledge, is what's moving the grid."
